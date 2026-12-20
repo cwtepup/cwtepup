@@ -1,7 +1,7 @@
-im wyatt
+WYATT / SAMUEL
 
-pup/pupself OR any but feminine pronouns
+HE/IT/THEY/PUP/PUPSELF
 
-ANY INT besides PROSHIPPERS/DARKSHIPPERS, HOMOPHOBES, RACISTS, ETC.
+DNI PROSHIPPERS/DARKSHIPPERS, HOMOPHOBES, TRANSPHOBES!
 
 ![image alt](https://ella.janitorai.com/bot-avatars/EFcQeapuG3fhH2Nl5Gjvu.webp?width=1200)
